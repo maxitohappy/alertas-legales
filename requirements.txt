@@ -13,7 +13,7 @@ argon2-cffi==25.1.0
 pyotp==2.12.1
 cryptography==50.0.2
 itsdangerous==2.2.0
-holidays==0.109
+holidays==0.110
 boto3==1.44.9
 qrcode==8.2
 tzdata==2026.6
